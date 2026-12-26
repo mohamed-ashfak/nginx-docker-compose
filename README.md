@@ -1,5 +1,9 @@
 # Nginx with Docker Compose
 
+## Architecture
+
+[![nginx-docker-compose architecture diagram](https://gitdiagram.com/mohamed-ashfak/nginx-docker-compose/diagram.png)](https://gitdiagram.com/mohamed-ashfak/nginx-docker-compose)
+
 Simple project: Nginx web server in Docker, serving my own static
 page. I made this to understand Docker Compose properly - ports,
 volumes and healthcheck in one file.
